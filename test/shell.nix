@@ -1,6 +1,7 @@
+{ bundle ? (import ../.nix/config.nix).default-bundle }:
 let
-  spec = import ../default.nix { inNixShell = false; };
-  pkgs = spec.setup.instances."9.2".pkgs;
+  spec = import ../shell.nix { inherit bundle; };
+  pkgs = spec.setup.instances.${bundle}.pkgs;
   suite = builtins.fetchTarball {
     url = "https://github.com/purepy-org/purepy-spec/archive/932554e041d2314a68366ce4a1b55f456fa1aefe.tar.gz";
     sha256 = "1n8ahjvlc1l42xgn5lcgqa7sw7s7hmkciam5yq8l60vzhl4q5yn2";

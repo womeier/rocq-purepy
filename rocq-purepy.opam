@@ -13,8 +13,8 @@ It includes a big-step semantics, a fuel-bounded evaluator, proofs of
 determinism and evaluator correctness, and executable examples."""
 
 depends: [
-  "rocq-core" {>= "9.2"}
-  "rocq-stdlib" {>= "9.2"}
+  "rocq-core" {>= "9.1" & < "9.3~"}
+  "rocq-stdlib" {>= "9.1"}
   "rocq-read-file" {>= "0.0.3"}
 ]
 build: [
