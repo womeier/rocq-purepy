@@ -4,7 +4,7 @@
 [![Rocq 9.2](https://github.com/womeier/rocq-purepy/actions/workflows/nix-action-9.2.yml/badge.svg)](https://github.com/womeier/rocq-purepy/actions/workflows/nix-action-9.2.yml)
 
 A Rocq mechanisation of [PurePy](https://github.com/purepy-org/purepy-spec),
-a pure functional subset of Python. It includes a [Parseque](https://github.com/rocq-community/parseque) parser, big-step semantics,
+a pure functional subset of Python. It includes a parser, big-step semantics,
 a fuel-bounded evaluator and proofs of evaluator correctness and determinism.
 
 **Status:** LLM-generated prototype. Do not depend on it yet.
