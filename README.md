@@ -4,16 +4,16 @@
 [![Rocq 9.2](https://github.com/womeier/rocq-purepy/actions/workflows/nix-action-9.2.yml/badge.svg)](https://github.com/womeier/rocq-purepy/actions/workflows/nix-action-9.2.yml)
 
 A Rocq mechanisation of [PurePy](https://github.com/purepy-org/purepy-spec),
-a pure functional subset of Python. It includes a parser, big-step semantics,
+a pure functional subset of Python. It includes a [Parseque](https://github.com/rocq-community/parseque) parser, big-step semantics,
 a fuel-bounded evaluator and proofs of evaluator correctness and determinism.
 
 **Status:** LLM-generated prototype. Do not depend on it yet.
 
 ## Meta
 
-- Original authors ([Isabelle/HOL mechanisation](https://github.com/purepy-org/isabelle-purepy/tree/e2b6a3f7922919bdba30167db400537909a86f78)):
-  - Roly Perera
-  - Nikolaus Huber
+- Authors:
+  - Roly Perera and Nikolaus Huber ([Isabelle/HOL mechanisation](https://github.com/purepy-org/isabelle-purepy/tree/e2b6a3f7922919bdba30167db400537909a86f78))
+  - Wolfgang Meier (Migration to Rocq)
 - Maintainer: Wolfgang Meier ([**@womeier**](https://github.com/womeier))
 - Compatible Rocq versions: 9.1 and 9.2
 - Rocq namespace: `PurePy`
@@ -39,7 +39,11 @@ builds the library and checks the proofs:
 ```sh
 nix-build                    # Rocq 9.2 (default)
 nix-build --argstr bundle 9.1
+result/bin/rocq-purepy --fuel 2000 test/even.py  # True
 ```
+
+The extracted OCaml interpreter accepts `rocq-purepy [--fuel N] FILE.py [ARG ...]`.
+It assumes a statically checked, single-file program.
 
 See the [development guide](DEVELOPMENT.md) for examples, conformance tests
 and limitations.
