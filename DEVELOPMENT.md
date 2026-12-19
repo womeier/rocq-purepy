@@ -53,10 +53,14 @@ Supply package parents explicitly, with empty source for namespace packages.
 ## Conformance
 
 ```sh
-nix-shell --pure test/shell.nix --run 'make all && python3 test/conformance.py'
+nix-build --argstr bundle 9.1
+nix-build --argstr bundle 9.2
 ```
 
-Pass `--argstr bundle 9.1` to `nix-shell` to test with Rocq 9.1.
+Both builds run conformance and check the installed library. Regenerate the
+GitHub Actions workflows from `.nix/config.nix` with
+`nix-shell --arg do-nothing true --run genNixActions`.
+
 The test environment pins the same PurePy v0.27.12 suite used by
 `isabelle-purepy`. The runner checks all 896 frontend classifications and
 diagnostics with the **Isabelle-generated checker**. Independently, it
