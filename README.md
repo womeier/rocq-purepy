@@ -22,15 +22,12 @@ a fuel-bounded evaluator and proofs of evaluator correctness and determinism.
 
 ### opam
 
-Add the [Rocq released repository](https://github.com/rocq-prover/opam/tree/master/released)
-to your [opam](https://opam.ocaml.org/doc/Install.html) switch for the dependencies,
-then install PurePy from source:
+Once PurePy is available in the [Rocq released repository](https://github.com/rocq-prover/opam/tree/master/released),
+install the latest release with [opam](https://opam.ocaml.org/doc/Install.html):
 
 ```sh
 opam repo add rocq-released https://rocq-prover.org/opam/released
-git clone https://github.com/womeier/rocq-purepy.git
-cd rocq-purepy
-opam install .
+opam install rocq-purepy
 ```
 
 ### Nix
