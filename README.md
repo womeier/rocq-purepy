@@ -15,7 +15,6 @@ a fuel-bounded evaluator and proofs of evaluator correctness and determinism.
   - Nikolaus Huber
 - Maintainer: Wolfgang Meier ([**@womeier**](https://github.com/womeier))
 - Compatible Rocq versions: 9.1 and 9.2
-- Additional dependencies: `rocq-stdlib` ≥ 9.1 and `rocq-read-file` ≥ 0.0.3
 - Rocq namespace: `PurePy`
 - Specification: [PurePy v0.27.12](https://github.com/purepy-org/purepy-spec/tree/932554e041d2314a68366ce4a1b55f456fa1aefe)
 
