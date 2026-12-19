@@ -22,8 +22,8 @@ a fuel-bounded evaluator and proofs of evaluator correctness and determinism.
 
 ### opam
 
-Once PurePy is available in the [Rocq released repository](https://github.com/rocq-prover/opam/tree/master/released),
-install the latest release with [opam](https://opam.ocaml.org/doc/Install.html):
+Install PurePy from the [Rocq released repository](https://github.com/rocq-prover/opam/tree/master/released)
+with [opam](https://opam.ocaml.org/doc/Install.html):
 
 ```sh
 opam repo add rocq-released https://rocq-prover.org/opam/released
