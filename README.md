@@ -4,10 +4,17 @@
 [![Rocq 9.2](https://github.com/womeier/rocq-purepy/actions/workflows/nix-action-9.2.yml/badge.svg)](https://github.com/womeier/rocq-purepy/actions/workflows/nix-action-9.2.yml)
 
 A Rocq mechanisation of [PurePy](https://github.com/purepy-org/purepy-spec),
-a pure functional subset of Python. It includes a parser, big-step semantics,
-a fuel-bounded evaluator and proofs of evaluator correctness and determinism.
+a pure functional subset of Python.
 
 **Status:** LLM-generated prototype. Do not depend on it yet.
+
+## Components and proven properties
+
+- **Lexer and parser:** Experimental.
+- **Big-step semantics:** Proven deterministic in Rocq.
+- **Evaluator:** [Proven sound for any fuel bound and complete with enough fuel](theories/Correctness.v)
+  relative to the Rocq semantics.
+- **Interpreter:** Extracted to OCaml and tested against the PurePy suite.
 
 ## Meta
 
