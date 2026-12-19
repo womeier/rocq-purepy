@@ -45,5 +45,11 @@ result/bin/rocq-purepy --fuel 2000 test/even.py  # True
 The extracted OCaml interpreter accepts `rocq-purepy [--fuel N] FILE.py [ARG ...]`.
 It assumes a statically checked, single-file program.
 
+Run the conformance suite and CLI tests:
+
+```sh
+nix-build --argstr job rocq-purepy-testing -o result-tests
+```
+
 See the [development guide](DEVELOPMENT.md) for examples, conformance tests
 and limitations.

@@ -92,8 +92,7 @@ def run(tests):
     with tempfile.TemporaryDirectory() as tmp:
         source = Path(tmp, "Suite.v")
         source.write_text("\n".join(generate(tests)))
-        flags = ["-Q", "_build/default/theories", "PurePy",
-                 "-Q", "_build/default/test", "PurePyTests"]
+        flags = ["-Q", "test", "PurePyTests"]
         proc = subprocess.run(["rocq", "compile", *flags, str(source)], text=True,
                               stdout=subprocess.PIPE, check=True)
         return re.findall(r'=\s*"([^"]*)"\s*:\s*(?:String\.)?string', proc.stdout)

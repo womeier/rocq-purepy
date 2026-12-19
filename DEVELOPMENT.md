@@ -60,11 +60,12 @@ Supply package parents explicitly, with empty source for namespace packages.
 ## Conformance
 
 ```sh
-nix-build --argstr bundle 9.1
-nix-build --argstr bundle 9.2
+nix-build --argstr job rocq-purepy-testing --argstr bundle 9.1 -o result-tests-9.1
+nix-build --argstr job rocq-purepy-testing --argstr bundle 9.2 -o result-tests-9.2
 ```
 
-Both builds run conformance and check the installed library. Regenerate the
+The `purepy-testing` overlay tests the installed library and executable.
+Each result contains `conformance.log` and `cli.log`. Regenerate the
 GitHub Actions workflows from `.nix/config.nix` with
 `nix-shell --arg do-nothing true --run genNixActions`.
 
