@@ -1,6 +1,6 @@
 # PurePy in Rocq
 
-[![Nix CI](https://github.com/womeier/purepy-rocq/actions/workflows/nix.yml/badge.svg)](https://github.com/womeier/purepy-rocq/actions/workflows/nix.yml)
+[![Nix CI](https://github.com/womeier/rocq-purepy/actions/workflows/nix.yml/badge.svg)](https://github.com/womeier/rocq-purepy/actions/workflows/nix.yml)
 
 A Rocq mechanisation of [PurePy](https://github.com/purepy-org/purepy-spec),
 a pure functional subset of Python. It includes a parser, big-step semantics,
@@ -29,8 +29,8 @@ then install PurePy from source:
 
 ```sh
 opam repo add rocq-released https://rocq-prover.org/opam/released
-git clone https://github.com/womeier/purepy-rocq.git
-cd purepy-rocq
+git clone https://github.com/womeier/rocq-purepy.git
+cd rocq-purepy
 opam install .
 ```
 
