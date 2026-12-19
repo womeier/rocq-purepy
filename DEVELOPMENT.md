@@ -82,6 +82,8 @@ with insufficient and sufficient fuel.
 
 ## Model (`theories/`)
 
+- `Lexer.v`: Parseque character parsers split physical lines and scan
+  lexemes. The indentation stack inserts `<indent>` and `<dedent>` tokens.
 - `TokenParser.v`, `Parser.v`: Parseque's sized token lists and recursive
   combinators, with non-consuming lookahead for optional syntax. Each
   recursive call checks that the remaining token list is shorter.
